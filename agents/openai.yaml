@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵动画逐镜制作"
+  short_description: "按镜号拆解参考片，编排动作、机位和提示词，校准关键帧并交付成片"
+  default_prompt: "用 $kling-shot-workflow 分析我提供的动画和分镜表，先做切点、首尾帧方案和可灵提示词，等我确认后再生成。"
